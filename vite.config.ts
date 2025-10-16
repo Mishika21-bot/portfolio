@@ -53,6 +53,9 @@
       target: 'esnext',
       outDir: 'build',
     },
+    optimizeDeps: {
+    include: ['main.tsx'], // Adjust the file name if needed
+  },
     server: {
       port: 3000,
       open: true,
